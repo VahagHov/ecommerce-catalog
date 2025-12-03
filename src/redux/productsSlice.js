@@ -7,6 +7,7 @@ const productsSlice = createSlice( {
     } ,
 
     reducers: {
+
         setProducts: (state , action) => {
             state.items = action.payload
         } ,
@@ -18,9 +19,11 @@ const productsSlice = createSlice( {
         handleLike: (state, action) => {
             const product = state.items.find(item => item.id === action.payload)
             if (product) {
-                product.liked = !product.liked
+                product.like = !product.like
             }
-        }
+        } ,
+            
+        
     }
 })
 

@@ -3,7 +3,7 @@ import { useDispatch, useSelector } from 'react-redux'
 import fetchProducts from '../redux/api';
 import { deleteProduct, handleLike } from '../redux/productsSlice';
 import { Link } from 'react-router-dom';
-import { ProductDetails } from './ProductDetails ';
+
 
 export const Products = () => {
   const dispatch = useDispatch()
@@ -14,7 +14,12 @@ export const Products = () => {
       }, [dispatch]);
   
   return (
+    <>
+          <button>View All</button>
+          <button>View ❤️</button>
+         
     <div className='products-container'>
+
         {product.map((product) => {
            return(
             <div key={product.id} className='card'> 
@@ -30,7 +35,7 @@ export const Products = () => {
                 </div>
 
                 <div className='card_like'>
-                    <button onClick={() => {dispatch(handleLike(product.id)) }}>  {product.liked ? '❤️' : '❤'}</button>
+                    <button onClick={() => {dispatch(handleLike(product.id)) }}>  {product.like ? '❤️' : '❤'}</button>
                     <button onClick={(e) => {dispatch(deleteProduct(product.id))}}>🗑️</button>
                 </div>
               </div>
@@ -38,5 +43,6 @@ export const Products = () => {
             
         })}
     </div>
+  </>
   )
 }

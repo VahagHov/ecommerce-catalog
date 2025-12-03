@@ -1,17 +1,26 @@
+
+body {
+  background-color: #1a1a1a41;
+  background-image: linear-gradient(135deg, #1a1a1a 50%, #3d3d3d 50%);
+  color: #f8718a; /* Golden accent */
+}
+
+
 .products-container {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-  gap: 40px;
-  padding: 20px;
+  grid-template-columns: repeat(auto-fit, minmax(222px, 1fr));
+  gap: 60px;
+  padding: 25px;
 }
 
 .card {
-  border: 1px solid #ddd;
-  border-radius: 8px;
+  border: 1px solid #dddddd;
+  border-radius: 25px;
   overflow: hidden;
   background-color: #fff;
   box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
   transition: transform 0.2s;
+  padding: 15px;
 }
 
 .card:hover {
@@ -20,8 +29,7 @@
 
 .card img {
   width: 100%;
-  height: 200px;
-  
+  height: 222px;
 }
 .Img_details {
   width: 200px;
@@ -30,6 +38,7 @@
 .card-description {
   padding: 15px;
   text-align: center;
+  text-transform: uppercase;
 }
 
 .card-description h3 {
@@ -40,7 +49,7 @@
 
 .card-description h2 {
   font-size: 1.5em;
-  color: #007BFF;
+  color: #ff0004;
   margin: 10px 0;
 }
 

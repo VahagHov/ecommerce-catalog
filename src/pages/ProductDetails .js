@@ -12,8 +12,8 @@ export const ProductDetails  = () => {
     };
 
   return (
-   
     <div>
+    
          <div>
           <img src={product.image} alt='#' className='Img_details' />
           </div>
